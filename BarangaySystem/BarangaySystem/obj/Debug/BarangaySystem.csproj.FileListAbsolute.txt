@@ -1,0 +1,7 @@
+C:\Users\Kenje\source\repos\BarangaySystem\BarangaySystem\bin\Debug\BarangaySystem.exe.config
+C:\Users\Kenje\source\repos\BarangaySystem\BarangaySystem\bin\Debug\BarangaySystem.exe
+C:\Users\Kenje\source\repos\BarangaySystem\BarangaySystem\bin\Debug\BarangaySystem.pdb
+C:\Users\Kenje\source\repos\BarangaySystem\BarangaySystem\obj\Debug\BarangaySystem.csproj.AssemblyReference.cache
+C:\Users\Kenje\source\repos\BarangaySystem\BarangaySystem\obj\Debug\BarangaySystem.csproj.CoreCompileInputs.cache
+C:\Users\Kenje\source\repos\BarangaySystem\BarangaySystem\obj\Debug\BarangaySystem.exe
+C:\Users\Kenje\source\repos\BarangaySystem\BarangaySystem\obj\Debug\BarangaySystem.pdb
